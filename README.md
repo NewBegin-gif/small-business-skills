@@ -1,6 +1,6 @@
 # Skills that do the job with you
 
-Four skills for an AI assistant such as Claude, Claude Code or Codex. Each one turns a free handbook into a working session. The assistant asks for your numbers, does the sums, writes the message and goes through the checks with you. It also tells you when you need no tool.
+Eight skills for an AI assistant such as Claude, Claude Code or Codex. Each one turns a free handbook into a working session. The assistant asks for your numbers, does the sums, writes the message and goes through the checks with you. It also tells you when you need no tool.
 
 | Skill | Say something like | You end with |
 |---|---|---|
@@ -8,6 +8,10 @@ Four skills for an AI assistant such as Claude, Claude Code or Codex. Each one t
 | `stop-missed-calls` | "Customers keep going to voicemail" | A phone that rings, a greeting, quick replies, and the sum that shows if a tool pays |
 | `shopify-product-page-check` | "People look at my product but don't buy" | The top question answered on the page, with a number in it |
 | `secure-small-business` | "I use the same password everywhere" or "I think I was hacked" | Seven steps with a check after each, or first aid |
+| `open-your-store` | "Why does my Shopify checkout cost more after a code?" | A guest checkout checked against your promise, with a fix and a list of what to test again |
+| `get-the-second-order` | "Why do my Shopify customers buy only once?" | A repeat rate, a fix or follow-up email, and the number of extra orders a code must bring |
+| `answer-repeat-questions` | "Why do we keep answering the same questions?" | Saved replies, one person responsible for each question and a check on whether a bot saves time |
+| `switch-web-host-or-stay` | "My hosting bill jumped. Should I move?" | A comparison of full bills through the same date, a page fix or a plan to move safely |
 
 ## What is in a skill
 
@@ -36,19 +40,19 @@ In a team or company account, the owner may have to allow this.
 
 - **You stay in charge.** The skills tell the assistant to ask before every action that sends, changes, publishes or pays. Your assistant may have its own settings for that, so check those too.
 - **Never type passwords, login codes or tax numbers in the chat.**
-- **Prices have a reading date.** They were read between October and December 2026, and they change. The skills tell the assistant to read the price again on the maker's own page before you decide.
+- **Prices have a reading date.** They were read between August and December 2026, and they change. The skills tell the assistant to read the price again on the maker's own page before you decide.
 - **An assistant can make mistakes,** also with a good skill. Check amounts and names yourself before you send something.
 - Nothing here is legal, tax or security advice for your own case.
 
 ## Who made this
 
-Independent review sites for business software. Office Software Marketplace made `get-quote-signed` and `secure-small-business`, ZeroTouch Support made `stop-missed-calls`, and Marketing & Sales Software made `shopify-product-page-check`.
+Independent review sites for business software. Office Software Marketplace made `get-quote-signed` and `secure-small-business`, ZeroTouch Support made `stop-missed-calls` and `answer-repeat-questions`, and Marketing & Sales Software made `shopify-product-page-check`, `open-your-store` and `get-the-second-order`. AIBuilder Marketplace made `switch-web-host-or-stay`.
 
 ## How it was tested
 
 **The tools.** An AI assistant tested tools in our own accounts, under our rules, and noted what it saw and on which date. Some tools we only read about. Each skill says which is which, and what we did not check. A few makers gave us free access for a test, and the text says so where it happened.
 
-**The skills.** An AI assistant played each skill through with made-up users: one who wants the tool at once, one who does not know the numbers, one who needs no tool. We repaired what went wrong. First the assistant that wrote the skills played these cases, then a second one that had not seen them before. No real customer has used them for us yet. A script recomputed the sums in the four `SKILL.md` files.
+**The skills.** An AI assistant played each skill through with made-up users: one who wants the tool at once, one who does not know the numbers, one who needs no tool. We repaired what went wrong. A second assistant also tried the first four skills. A fresh assistant tested the other four on paper with four new cases each, including changing monthly figures and requests beyond the evidence. It checked the claims against the handbooks. No real customer has used them for us yet. A script recomputed the sums in the eight `SKILL.md` files.
 
 ## Use and share
 
@@ -56,4 +60,4 @@ You may copy, change and share these skills, also for your work. Say where they 
 
 ## How we are paid
 
-The skills link only to our own reviews. **Those reviews contain partner links that may earn us a commission** if you buy through them. The assistant has to tell you this when it gives you such a link. A maker cannot buy a place in a skill. We leave discount codes out, because they expire: a running offer is in the review.
+The skills link only to our own reviews. **Those reviews contain partner links that may earn us a commission** if you buy through them. The assistant has to tell you this when it gives you such a link. A maker cannot buy a place in a skill. We leave partner discount codes out, because they expire: a running offer is in the review.
